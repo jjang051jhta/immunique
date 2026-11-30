@@ -20,7 +20,8 @@
 }
 .header.active {
   height: 320px;
-  background-color: #fff;
+  background-color: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(20px);
 }
 .header.active:after {
   background-color: #ccc;
