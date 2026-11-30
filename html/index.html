@@ -17,6 +17,7 @@
     <meta property="og:image" content="https://jjang051jhta.github.io/immunique/images/common/og-image.png" />
 
     <title>immunique</title>
+    <!-- prettier-ignore -->
     <link
       rel="stylesheet"
       as="style"
@@ -25,10 +26,56 @@
     />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_outward,arrow_back,arrow_forward,psychology,emoji_objects,diversity_3,cycle,shopping_cart,factory,chat,arrows_output"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=language"
     />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
   </head>
   <body>
-    <h1>immunique</h1>
+    <header class="header">
+      <h1 class="logo">
+        <a href="">
+          <img src="../images/common/logo.png" alt="" />
+        </a>
+      </h1>
+      <nav class="gnb">
+        <ul class="list">
+          <li>
+            <a href="" class="depth01">About us</a>
+            <ul class="sub">
+              <li><a href="">대표 인사말</a></li>
+              <li><a href="">회사 개요</a></li>
+              <li><a href="">경영 철학</a></li>
+              <li><a href="">조직 & 네트워크</a></li>
+            </ul>
+          </li>
+
+          <li>
+            <a href="" class="depth01">R&D</a>
+            <ul class="sub">
+              <li><a href="">플랫폼</a></li>
+              <li><a href="">재생의료</a></li>
+              <li><a href="">파이프라인</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="" class="depth01">PR</a>
+            <ul class="sub">
+              <li><a href="">공지</a></li>
+              <li><a href="">뉴스</a></li>
+            </ul>
+          </li>
+          <li><a href="" class="depth01">Careers</a></li>
+        </ul>
+      </nav>
+      <div class="util-menu">
+        <button class="language">
+          <span class="material-symbols-outlined"> language </span>
+        </button>
+      </div>
+    </header>
+    <div class="main-visual">
+      <video src="../images/main/visual.mp4" muted autoplay loop></video>
+    </div>
   </body>
 </html>
