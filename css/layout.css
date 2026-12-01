@@ -14,6 +14,17 @@ body {
   line-height: 1.2;
 }
 
+.btn {
+  background-color: #490e67;
+  max-height: 50px;
+  padding: 20px 30px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  border-radius: 5px;
+}
+
 .header {
   position: fixed;
   z-index: 99;
@@ -184,4 +195,46 @@ body {
 .section01 .desc {
   font-size: 24px;
   color: #737373;
+}
+
+.section02 {
+  padding: 150px 0;
+}
+.section02 .item-box {
+  display: flex;
+  padding: 50px 0;
+  border-top: 1px solid #737373;
+}
+.section02 .item-box:nth-child(2) {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+.section02 .item-box .txt-box {
+  flex-basis: 50%;
+}
+.section02 .item-box .txt-box .platform {
+  font-size: 24px;
+  color: #490e67;
+  font-family: "PT Serif";
+  font-weight: 700;
+}
+.section02 .item-box .txt-box .desc {
+  font-size: 24px;
+  color: #737373;
+  margin-top: 30px;
+}
+.section02 .item-box .txt-box .desc strong {
+  font-weight: 500;
+  color: #000;
+}
+.section02 .item-box .txt-box .btn {
+  margin-top: 30px;
+}
+.section02 .item-box .video-box {
+  flex-basis: 50%;
+}
+.section02 .item-box .video-box video {
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
 }
