@@ -3,6 +3,17 @@ body {
   min-height: 3000px;
 }
 
+.container {
+  max-width: 1600px;
+  margin: auto;
+}
+
+.heading02 {
+  font-size: 64px;
+  font-family: "PT Serif";
+  line-height: 1.2;
+}
+
 .header {
   position: fixed;
   z-index: 99;
@@ -164,4 +175,13 @@ body {
   color: transparent;
   font-weight: 700;
   -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
+}
+
+.section01 {
+  padding: 150px 0;
+  background-color: #eee;
+}
+.section01 .desc {
+  font-size: 24px;
+  color: #737373;
 }
