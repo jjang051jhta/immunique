@@ -5,12 +5,13 @@ body {
 
 .header {
   position: fixed;
+  z-index: 99;
   width: 100%;
   display: flex;
   justify-content: center;
   height: 100px;
   // border-bottom: 1px solid #000;
-  overflow: hidden;
+  //overflow: hidden;
   // align-items: center;
   transition: all 0.25s ease;
   &:after {
@@ -45,22 +46,24 @@ body {
       color: #000;
     }
   }
-  &.active {
-    height: 320px;
-    &:after {
-      background-color: #ccc;
-    }
-  }
   &.on {
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
     &:after {
       background-color: transparent;
     }
   }
+  &.active {
+    height: 320px;
+    &:after {
+      background-color: #ccc;
+    }
+  }
   .gnb {
     color: #fff;
     font-size: 20px;
     font-weight: 500; //100<400<900
+    overflow: hidden;
+    //height: 100%;
     transition: all 0.25s ease;
     .list {
       display: flex;
@@ -127,9 +130,41 @@ body {
     right: 50px;
     height: 100px;
     display: flex;
+    flex-direction: column;
+    justify-content: center;
     align-items: center;
     color: #fff;
     transition: all 0.25s ease;
+    z-index: 5;
+    .language {
+      position: absolute;
+      top: 70px;
+      display: flex;
+      flex-direction: column;
+      padding: 10px 15px;
+      border-radius: 3px;
+      background-color: #fff;
+      color: #000;
+      clip-path: inset(0 0 100% 0);
+      opacity: 0;
+      visibility: hidden;
+      overflow: hidden;
+      transition:
+        clip-path 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.25s ease,
+        visibility 0.35s;
+      a:first-child {
+        padding-bottom: 5px;
+        margin-bottom: 5px;
+        border-bottom: 1px solid #000;
+      }
+      &.on {
+        clip-path: inset(0 0 0 0);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+    }
   }
 }
 .main-visual {

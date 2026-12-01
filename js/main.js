@@ -22,3 +22,9 @@ window.addEventListener("scroll", () => {
     header.classList.remove("on");
   }
 });
+const btnLanguage = document.querySelector(".btn-language");
+const language = document.querySelector(".language");
+
+btnLanguage.addEventListener("click", () => {
+  language.classList.toggle("on");
+});
