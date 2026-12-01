@@ -1,3 +1,8 @@
+body {
+  font-family: "Pretendard", sans-serif;
+  min-height: 3000px;
+}
+
 .header {
   position: fixed;
   width: 100%;
@@ -18,25 +23,33 @@
   pointer-events: none;
   top: 99px;
 }
-.header.active {
-  height: 320px;
+.header.active, .header.on {
   background-color: rgba(255, 255, 255, 0.75);
   backdrop-filter: blur(20px);
+}
+.header.active .gnb, .header.on .gnb {
+  color: #000;
+}
+.header.active .logo a .color, .header.on .logo a .color {
+  opacity: 1;
+}
+.header.active .logo a .white, .header.on .logo a .white {
+  opacity: 0;
+}
+.header.active .util-menu, .header.on .util-menu {
+  color: #000;
+}
+.header.active {
+  height: 320px;
 }
 .header.active:after {
   background-color: #ccc;
 }
-.header.active .gnb {
-  color: #000;
+.header.on {
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
 }
-.header.active .logo a .color {
-  opacity: 1;
-}
-.header.active .logo a .white {
-  opacity: 0;
-}
-.header.active .util-menu {
-  color: #000;
+.header.on:after {
+  background-color: transparent;
 }
 .header .gnb {
   color: #fff;
@@ -111,6 +124,7 @@
      object-fit: cover;
 }
 .main-visual .txt-box {
+  font-family: "PT Serif";
   position: absolute;
   color: #fff;
   top: 50%;
@@ -118,6 +132,6 @@
   font-size: clamp(24px, 5vw, 64px);
   left: 100px;
   color: transparent;
-  font-weight: 900;
+  font-weight: 700;
   -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
 }

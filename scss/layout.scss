@@ -1,3 +1,8 @@
+body {
+  font-family: "Pretendard", sans-serif;
+  min-height: 3000px;
+}
+
 .header {
   position: fixed;
   width: 100%;
@@ -19,13 +24,10 @@
     pointer-events: none;
     top: 99px;
   }
-  &.active {
-    height: 320px;
+  &.active,
+  &.on {
     background-color: rgba(255, 255, 255, 0.75);
     backdrop-filter: blur(20px);
-    &:after {
-      background-color: #ccc;
-    }
     .gnb {
       color: #000;
     }
@@ -41,6 +43,18 @@
     }
     .util-menu {
       color: #000;
+    }
+  }
+  &.active {
+    height: 320px;
+    &:after {
+      background-color: #ccc;
+    }
+  }
+  &.on {
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+    &:after {
+      background-color: transparent;
     }
   }
   .gnb {
@@ -125,6 +139,7 @@
     object-fit: cover;
   }
   .txt-box {
+    font-family: "PT Serif";
     position: absolute;
     color: #fff;
     top: 50%;
@@ -132,7 +147,7 @@
     font-size: clamp(24px, 5vw, 64px);
     left: 100px;
     color: transparent;
-    font-weight: 900;
+    font-weight: 700;
     -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
   }
 }
