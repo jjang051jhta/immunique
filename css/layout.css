@@ -1,16 +1,18 @@
 body {
-  font-family: "Pretendard", sans-serif;
+  font-family: "PT Serif", "Pretendard", sans-serif;
   min-height: 3000px;
 }
 
 .container {
-  max-width: 1600px;
+  max-width: 1500px;
   margin: auto;
+}
+.container.wide {
+  max-width: 1700px;
 }
 
 .heading02 {
   font-size: 64px;
-  font-family: "PT Serif";
   line-height: 1.2;
 }
 
@@ -74,6 +76,7 @@ body {
   background-color: #ccc;
 }
 .header .gnb {
+  font-family: "Pretendard";
   color: #fff;
   font-size: 20px;
   font-weight: 500;
@@ -176,7 +179,6 @@ body {
      object-fit: cover;
 }
 .main-visual .txt-box {
-  font-family: "PT Serif";
   position: absolute;
   color: #fff;
   top: 50%;
@@ -237,4 +239,50 @@ body {
   width: 100%;
   border-radius: 20px;
   overflow: hidden;
+}
+
+.section03 {
+  padding: 150px 0;
+}
+.section03 .container {
+  position: relative;
+}
+.section03 .slider li {
+  height: 650px;
+  border-radius: 50px;
+  overflow: hidden;
+}
+.section03 .slider li.visual01 {
+  background-image: url("../images/main/pipeline_slide_1.png");
+}
+.section03 .slider li.visual02 {
+  background-image: url("../images/main/pipeline_slide_2.png");
+}
+.section03 .info-box {
+  position: absolute;
+  color: #fff;
+  width: 100%;
+  padding: 0 100px;
+  top: 50%;
+  z-index: 1;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.section03 .info-box .txt-box {
+  color: #000;
+  padding: 50px;
+  border-radius: 30px;
+  background-color: rgba(255, 255, 255, 0.75);
+}
+.section03 .info-box .txt-box .heading03 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+.section03 .info-box .txt-box .desc {
+  color: #737373;
+  font-size: 24px;
+  margin-bottom: 20px;
 }
