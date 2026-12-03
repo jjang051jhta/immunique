@@ -261,11 +261,15 @@ body {
   }
 }
 .section03 {
+  overflow: hidden;
   padding: 150px 0;
   .container {
     position: relative;
   }
   .slider {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
     li {
       height: 650px;
       border-radius: 50px;
@@ -278,33 +282,84 @@ body {
         background-image: url("../images/main/pipeline_slide_2.png");
       }
     }
+    &:after {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.3);
+      position: absolute;
+      left: 0;
+      top: 0;
+      z-index: 1;
+      border-radius: 50px;
+    }
   }
+
   .info-box {
     position: absolute;
+    z-index: 2;
+    overflow: hidden;
     color: #fff;
     width: 100%;
     padding: 0 100px;
+    box-sizing: border-box;
     top: 50%;
-    z-index: 1;
     transform: translateY(-50%);
     display: flex;
     justify-content: space-between;
     align-items: center;
+    .title-slider {
+      overflow: hidden;
+      .swiper-wrapper {
+        align-items: center;
+      }
+    }
     .txt-box {
+      width: 560px;
+      box-sizing: border-box;
       color: #000;
       padding: 50px;
       border-radius: 30px;
       background-color: rgba(255, 255, 255, 0.75);
+      position: relative;
+      &:after {
+        content: "";
+        display: block;
+        width: 500px;
+        height: 1px;
+        background-color: #fff;
+        position: absolute;
+        top: 50%;
+        left: -200%;
+      }
       .heading03 {
         font-size: 32px;
         margin-bottom: 20px;
         font-weight: 500;
       }
+
       .desc {
         color: $gray-500;
         font-size: 24px;
         margin-bottom: 20px;
       }
     }
+  }
+  .rolling-txt {
+    //자식이 가지는 크기만큼 부모크기를 바꾸겠다.
+    width: max-content;
+    display: flex;
+    font-size: clamp(60px, 10vw, 200px);
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    animation: marquee 10s linear infinite;
+  }
+}
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
   }
 }
