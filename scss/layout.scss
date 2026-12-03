@@ -2,7 +2,6 @@
 
 body {
   font-family: "PT Serif", "Pretendard", sans-serif;
-  min-height: 3000px;
 }
 .container {
   max-width: 1500px;
@@ -378,7 +377,7 @@ body {
   padding: 150px 0;
   .title-box {
     text-align: center;
-    margin-bottom: 100px;
+    padding-bottom: 100px;
     .heading02 {
       font-size: 24px;
       color: $main-color;
@@ -395,17 +394,19 @@ body {
       flex-direction: column;
       gap: 15px;
       li {
-        padding: 20px;
+        padding: 20px 20px 20px 50px; //상 우 하 좌
         background-color: #fff;
         border-radius: 10px;
         display: flex;
         align-items: center;
-        gap: 30px;
+        font-family: "Pretandard";
+        gap: 20px;
         .sticker {
           padding: 5px 15px;
           border-radius: 5px;
           font-size: 14px;
           font-family: "Pretandard";
+          margin-left: 20px;
           &.notice {
             background-color: #f0e1e1;
             color: $main-color;
@@ -421,9 +422,51 @@ body {
         }
         .arrow {
           margin-left: auto;
+          background-color: $main-color;
+          color: #fff;
+          padding: 10px;
+          border-radius: 5px;
+          display: flex;
+          align-items: center;
         }
       }
     }
+  }
+}
+
+.footer {
+  padding: 100px 0;
+  .container {
+    display: flex;
+    justify-content: space-between;
+    .logo {
+      img {
+        width: 170px;
+      }
+    }
+    .company-info {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      .item {
+        display: flex;
+        gap: 20px;
+        dl {
+          display: flex;
+          align-items: center;
+          dt:after {
+            content: ":";
+            display: inline-block;
+            padding: 0 10px;
+          }
+        }
+      }
+    }
+  }
+}
+.section05 {
+  .map {
+    height: 500px;
   }
 }
 @keyframes marquee {
