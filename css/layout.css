@@ -308,12 +308,27 @@ body {
 .section03 .info-box .txt-box:after {
   content: "";
   display: block;
-  width: 500px;
+  width: 400px;
   height: 1px;
   background-color: #fff;
   position: absolute;
   top: 50%;
-  left: -200%;
+  left: -500px;
+}
+.section03 .info-box .txt-box .navigation {
+  position: absolute;
+  right: 50px;
+  bottom: 50px;
+  z-index: 2;
+}
+.section03 .info-box .txt-box .swiper-slide {
+  display: flex;
+  flex-direction: column;
+  height: 300px;
+}
+.section03 .info-box .txt-box .swiper-slide .btn {
+  align-self: flex-start;
+  margin-top: auto;
 }
 .section03 .info-box .txt-box .heading03 {
   font-size: 32px;
@@ -332,6 +347,58 @@ body {
   font-size: clamp(60px, 10vw, 200px);
   text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
   animation: marquee 10s linear infinite;
+}
+
+.section04 {
+  background-color: #e5e5e5;
+  padding: 150px 0;
+}
+.section04 .title-box {
+  text-align: center;
+  margin-bottom: 100px;
+}
+.section04 .title-box .heading02 {
+  font-size: 24px;
+  color: #490e67;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.section04 .title-box p {
+  font-size: 40px;
+}
+.section04 .notice .list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.section04 .notice .list li {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.section04 .notice .list li .sticker {
+  padding: 5px 15px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-family: "Pretandard";
+}
+.section04 .notice .list li .sticker.notice {
+  background-color: #f0e1e1;
+  color: #490e67;
+}
+.section04 .notice .list li .sticker.news {
+  background-color: #ebe1f0;
+  color: #490e67;
+}
+.section04 .notice .list li .title {
+  font-size: 20px;
+  font-weight: 500;
+}
+.section04 .notice .list li .arrow {
+  margin-left: auto;
 }
 
 @keyframes marquee {
